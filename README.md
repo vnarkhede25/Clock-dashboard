@@ -45,4 +45,6 @@ clock-dashboard/
 ```
 ## Screenshot
 <img width="959" height="478" alt="Screenshot 2026-07-28 232527" src="https://github.com/user-attachments/assets/a63533c8-8eb0-4ddf-b90e-ba739235bf54" />
+
+
 <img width="952" height="475" alt="Screenshot 2026-07-28 233537" src="https://github.com/user-attachments/assets/5d05c7c7-6288-464d-b369-c04abee05254" />
