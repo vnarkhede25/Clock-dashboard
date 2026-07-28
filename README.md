@@ -42,6 +42,6 @@ clock-dashboard/
 ├── package.json
 ├── vite.config.js
 └── README.md
-
+```
 ## Screenshot
 <img width="959" height="478" alt="Screenshot 2026-07-28 232527" src="https://github.com/user-attachments/assets/a63533c8-8eb0-4ddf-b90e-ba739235bf54" />
