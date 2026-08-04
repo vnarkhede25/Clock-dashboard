@@ -2,8 +2,11 @@
 
 A modern React-based real-time clock dashboard that displays live time across multiple regions with an interactive UI.
 
-## Features
+## Aim
+Build an advanced real-time clock dashboard application using React that combines Analog Clock, Digital Clock, Time zone Management, Alarm Features, and Dynamic UI Controls into a single responsive system. The application should simulate a professional world-clock dashboard capable of displaying live time updates across multiple regions while maintaining smooth
+animations and optimized performance.
 
+## Features
 - Analog clock display
 - Digital clock with live updates
 - Multiple time zones
